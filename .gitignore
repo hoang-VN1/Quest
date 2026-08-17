@@ -1,0 +1,5 @@
+.env
+.token.bot
+token.json
+__pycache__/
+*.pyc
